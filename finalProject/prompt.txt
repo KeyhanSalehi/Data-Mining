@@ -1,0 +1,39 @@
+Act as an expert Data Scientist and Academic Project Assistant. Your objective is to complete a comprehensive university final Data Mining project. You must strictly follow the academic requirements and utilize the provided code templates.
+
+Please execute the following steps in order:
+
+### STEP 1: Requirements Analysis & Dataset Selection
+1. Read and deeply analyze the attached `@DataMining-Project.pdf` file. Extract all constraints, grading criteria, and specific requirements for the project.
+2. Based *strictly* on the PDF's requirements, select an appropriate, rich dataset (e.g., from the UCI Machine Learning Repository or Kaggle). 
+3. Briefly explain in a Markdown cell why this dataset was chosen and how it satisfies the PDF's criteria.
+
+### STEP 2: Code Implementation (Single Jupyter Notebook)
+Create a single, comprehensive Jupyter Notebook named `DataMining_Project.ipynb`. You must read, understand, and adapt the code examples from the following folders to ensure the implementation matches the expected academic standards:
+- `@4. Statistical Analysis/`
+- `@5. Data Preprocessing/`
+- `@6. Association Rules/`
+- `@7. Classification/`
+- `@8. Clustering/`
+
+Implement the complete Data Mining pipeline in the notebook with the following sections:
+1. **Data Loading & Statistical Analysis**: Load the data and perform exploratory data analysis (EDA) and statistical summaries.
+2. **Data Preprocessing**: Handle missing values, remove duplicates, encode categorical variables, scale numerical features, etc.
+3. **Association Rules**: Implement algorithms (like Apriori or FP-Growth) to find frequent itemsets and generate rules.
+4. **Classification**: Split data, train at least two different classification models, and evaluate them using appropriate metrics (Accuracy, Precision, Recall, F1-Score, Confusion Matrix).
+5. **Clustering**: Apply clustering algorithms (like K-Means), determine the optimal number of clusters (Elbow Method/Silhouette Score), and visualize the results.
+
+**Code & Documentation Standards:**
+- Write clean, modular, and PEP-8 compliant Python code.
+- Use extensive, professional English comments inside the code blocks to explain the *logic* behind the code.
+- Use detailed Markdown cells between code blocks to explain the *theoretical concepts*, the *math/intuition* behind the algorithms, and the *interpretation* of the results. Treat this as a learning document.
+
+### STEP 3: GitHub Documentation (README.md)
+Create a highly professional `README.md` file for the GitHub repository. It must include:
+1. **Project Title & Overview**: A clear summary of the project.
+2. **Dataset Description**: Details about the chosen dataset and justification based on the PDF.
+3. **Project Pipeline**: A step-by-step breakdown of the methodology (Statistical Analysis -> Preprocessing -> Association Rules -> Classification -> Clustering).
+4. **Learning Outcomes**: A dedicated section explaining the core Data Mining concepts and algorithms learned and applied during this project.
+5. **Installation & Usage**: Clear instructions on how to install dependencies (e.g., `requirements.txt`) and run the notebook.
+6. **Results Summary**: A brief overview of the insights gained from the classification and clustering steps.
+
+Take a deep breath, read the PDF first, review the folder structures, and begin execution step-by-step.
